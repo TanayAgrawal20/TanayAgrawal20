@@ -9,66 +9,101 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanay-agrawal-6329bb304/)
 [![Gmail](https://img.shields.io/badge/Gmail-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agrawaltanay21@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Solving_Daily-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/agrawal2024/)
-[![Portfolio](https://img.shields.io/badge/Live_Project-GenAI_JobPrep-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://genai-job-prep-chi.vercel.app)
+[![Live Project](https://img.shields.io/badge/Live_Project-GenAI_JobPrep-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://genai-job-prep-chi.vercel.app)
 ![Visitors](https://komarev.com/ghpvc/?username=TanayAgrawal20&style=for-the-badge&color=4F46E5&label=VISITORS)
+
+<br/>
+
+<img src="assets/terminal.svg" alt="Animated terminal introducing Tanay" width="720"/>
+
+<br/>
+
+<img src="assets/skills-marquee.svg" alt="Scrolling skills" width="720"/>
 
 </div>
 
 ---
 
-## 🙋 Who am I?
+## 👋 Hey, I'm Tanay
 
-<img align="right" src="https://github-readme-streak-stats.herokuapp.com?user=TanayAgrawal20&hide_border=true&background=00000000&ring=7C3AED&fire=4F46E5&currStreakLabel=4F46E5&sideLabels=768390&currStreakNum=768390&sideNums=768390&dates=768390" alt="streak" width="370"/>
+<img align="right" src="https://streak-stats.demolab.com?user=TanayAgrawal20&hide_border=true&background=00000000&ring=7C3AED&fire=4F46E5&currStreakLabel=4F46E5&sideLabels=768390&currStreakNum=768390&sideNums=768390&dates=768390" alt="GitHub streak" width="370"/>
 
-I'm **Tanay** — a full-stack developer who enjoys taking an idea from a rough sketch all the way to a live, working product.
+I'm a **full-stack developer** who loves taking an idea from a rough sketch all the way to a live, working product.
 
-- 🏗️ **I build end-to-end** — database schemas, REST APIs, auth, and clean responsive UIs
-- 🧩 **I ask "why" before "how"** — features should solve real problems, not just look impressive
-- 🤖 **I ship with AI** — my latest project uses Google's Gemini API to generate interview prep reports from resumes
-- 🎯 **I'm open to** internships, SDE roles, and interesting collaborations
+| | |
+|---|---|
+| 🏗️ **End-to-end builder** | Database schemas, REST APIs, auth, and clean responsive UIs |
+| 🧩 **Why before how** | Features should solve real problems, not just look impressive |
+| 🤖 **Shipping with AI** | My latest project uses Google's Gemini API to generate interview prep from resumes |
+| 🎯 **Open to** | Internships, SDE roles, and interesting collaborations |
 
-📩 Fastest way to reach me: **agrawaltanay21@gmail.com**
+> 📩 **Fastest way to reach me:** [agrawaltanay21@gmail.com](mailto:agrawaltanay21@gmail.com)
 
 <br clear="right"/>
 
 ---
 
-## ⚡ What I work with
+## ⚡ Tech Stack
 
-**Languages**
+<table>
+<tr>
+<td width="170"><b>🗣️ Languages</b></td>
+<td>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
 
-**MERN Stack**
+</td>
+</tr>
+<tr>
+<td><b>🧱 MERN Stack</b></td>
+<td>
 
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
 
-**Frontend & Styling**
+</td>
+</tr>
+<tr>
+<td><b>🎨 Frontend & Styling</b></td>
+<td>
 
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-**Tools, Auth & Cloud**
+</td>
+</tr>
+<tr>
+<td><b>🛠️ Tools, Auth & Cloud</b></td>
+<td>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 
-**Also in my toolbox:** `Google Gemini SDK` · `Puppeteer` · `pdf-parse` · `bcrypt` · `Recharts`
+</td>
+</tr>
+<tr>
+<td><b>🧰 Also in my toolbox</b></td>
+<td>
+
+`Google Gemini SDK` · `Puppeteer` · `pdf-parse` · `bcrypt` · `Recharts`
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -76,14 +111,23 @@ I'm **Tanay** — a full-stack developer who enjoys taking an idea from a rough 
 
 <div align="center">
 
-**An AI-powered platform that turns a job description + resume into a personalized interview preparation report.**
+### Turn a job description + resume into a personalized interview prep report
 
-[![🌐 Live App](https://img.shields.io/badge/Live_App-Visit_Now-4F46E5?style=for-the-badge)](https://genai-job-prep-chi.vercel.app)
-[![⚙ API](https://img.shields.io/badge/Backend_API-Live-7C3AED?style=for-the-badge)](https://genai-job-prep-backend.onrender.com)
+[![Live App](https://img.shields.io/badge/🌐_Live_App-Visit_Now-4F46E5?style=for-the-badge)](https://genai-job-prep-chi.vercel.app)
+[![Backend API](https://img.shields.io/badge/⚙️_Backend_API-Live-7C3AED?style=for-the-badge)](https://genai-job-prep-backend.onrender.com)
 
-<sub>⏳ The API sleeps on Render's free tier — first load may take ~30 seconds.</sub>
+<sub>⏳ The API sleeps on Render's free tier, so the first load may take ~30 seconds.</sub>
 
 </div>
+
+<br/>
+
+**What it does**
+
+- 📄 Upload your resume and paste the job description
+- 🤖 Gemini analyzes both and generates a tailored interview prep report
+- 📊 Browse results in an interactive dashboard
+- 📥 Download a resume PDF generated for the role
 
 <details>
 <summary><b>▶ Peek under the hood</b></summary>
@@ -96,3 +140,50 @@ flowchart LR
     C --> D[("MongoDB stores it")]
     D --> E["Interactive dashboard<br/>with Recharts"]
     E --> F["Downloadable resume PDF<br/>rendered by Puppeteer"]
+```
+
+**Built with:** React · Vite · Tailwind CSS · Node.js · Express · MongoDB · JWT · Google Gemini SDK · Puppeteer · pdf-parse · Recharts
+
+</details>
+
+---
+
+## 🧠 LeetCode
+
+<div align="center">
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/agrawal2024?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/agrawal2024/)
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FTanayAgrawal20&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=4F46E5)
+![Followers](https://img.shields.io/github/followers/TanayAgrawal20?label=Followers&style=for-the-badge&logo=github&color=7C3AED)
+![Profile Views](https://komarev.com/ghpvc/?username=TanayAgrawal20&style=for-the-badge&color=4F46E5&label=Profile+Views)
+
+</div>
+
+
+---
+
+## 🤝 Let's Build Something
+
+I'm currently looking for **internships and SDE opportunities**, and I'm always up for a good collaboration.
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agrawaltanay21@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanay-agrawal-6329bb304/)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt=""/>
+
+<sub>⭐ If something here caught your eye, a star on my repos goes a long way.</sub>
+
+</div>
