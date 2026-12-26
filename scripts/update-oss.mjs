@@ -7,7 +7,7 @@ const url = `https://api.github.com/search/issues?q=${query}&per_page=100&sort=u
 
 const res = await fetch(url, {
   headers: {
-    Accept: "application/vnd.【entity-github¦canonical_name=GitHub】+json",
+    Accept: "application/vnd.github+json",
     Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
   },
 });
