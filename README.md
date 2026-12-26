@@ -152,13 +152,17 @@ flowchart LR
 ## 🌱 Open Source Contributions
 
 <!-- OSS:START -->
-**3 merged PRs** across 2 projects:
+<div align="center">
+
+![Merged_PRs](https://img.shields.io/badge/Merged_PRs-3-7C3AED?style=for-the-badge) ![Projects](https://img.shields.io/badge/Projects-2-7C3AED?style=for-the-badge)
+
+</div>
 
 | Project | Contribution | Status |
 |---|---|---|
-| [commune](https://github.com/Haseeb-MernStack/commune) | [perf(web): reserve the scrollbar space so the page does not shift sideways](https://github.com/Haseeb-MernStack/commune/pull/1025) | ✅ Merged |
-| [commune](https://github.com/Haseeb-MernStack/commune) | [feat(web): the composer and comment boxes grow with what is typed](https://github.com/Haseeb-MernStack/commune/pull/856) | ✅ Merged |
-| [cuttle](https://github.com/cuttle-cards/cuttle) | [Lobby: turn invite placeholder into a button that copies the invite link](https://github.com/cuttle-cards/cuttle/pull/1600) | ✅ Merged |
+| <img src="https://github.com/Haseeb-MernStack.png?size=40" width="20" height="20" /> **[commune](https://github.com/Haseeb-MernStack/commune)** ![stars](https://img.shields.io/github/stars/Haseeb-MernStack/commune?style=flat-square&color=7C3AED) | [perf(web): reserve the scrollbar space so the page does not shift sideways](https://github.com/Haseeb-MernStack/commune/pull/1025) `#1025` | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
+| <img src="https://github.com/Haseeb-MernStack.png?size=40" width="20" height="20" /> **[commune](https://github.com/Haseeb-MernStack/commune)** ![stars](https://img.shields.io/github/stars/Haseeb-MernStack/commune?style=flat-square&color=7C3AED) | [feat(web): the composer and comment boxes grow with what is typed](https://github.com/Haseeb-MernStack/commune/pull/856) `#856` | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
+| <img src="https://github.com/cuttle-cards.png?size=40" width="20" height="20" /> **[cuttle](https://github.com/cuttle-cards/cuttle)** ![stars](https://img.shields.io/github/stars/cuttle-cards/cuttle?style=flat-square&color=7C3AED) | [Lobby: turn invite placeholder into a button that copies the invite link](https://github.com/cuttle-cards/cuttle/pull/1600) `#1600` | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
 <!-- OSS:END -->
 
 ---
