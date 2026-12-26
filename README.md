@@ -156,9 +156,9 @@ flowchart LR
 
 | Project | Contribution | Status |
 |---|---|---|
-| [Commune](https://github.com/Haseeb-MernStack/commune) | [feat(web): the composer and comment boxes grow with what is typed](https://github.com/Haseeb-MernStack/commune/pull/856) | ✅ Merged |
-| [Commune](https://github.com/Haseeb-MernStack/commune) | [perf(web): reserve the scrollbar space so the page does not shift sideways](https://github.com/Haseeb-MernStack/commune/pull/1025) | ✅ Merged |
-| [Cuttle](https://github.com/cuttle-cards/cuttle) | [Lobby invite button](https://github.com/cuttle-cards/cuttle/pull/1600) | ✅ Merged |
+| [commune](https://github.com/Haseeb-MernStack/commune) | [perf(web): reserve the scrollbar space so the page does not shift sideways](https://github.com/Haseeb-MernStack/commune/pull/1025) | ✅ Merged |
+| [commune](https://github.com/Haseeb-MernStack/commune) | [feat(web): the composer and comment boxes grow with what is typed](https://github.com/Haseeb-MernStack/commune/pull/856) | ✅ Merged |
+| [cuttle](https://github.com/cuttle-cards/cuttle) | [Lobby: turn invite placeholder into a button that copies the invite link](https://github.com/cuttle-cards/cuttle/pull/1600) | ✅ Merged |
 <!-- OSS:END -->
 
 ---
