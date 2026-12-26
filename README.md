@@ -26,7 +26,7 @@
 
 ## 👋 Hey, I'm Tanay
 
-<img align="right" src="https://streak-stats.demolab.com?user=TanayAgrawal20&hide_border=true&background=00000000&ring=7C3AED&fire=4F46E5&currStreakLabel=4F46E5&sideLabels=768390&currStreakNum=768390&sideNums=768390&dates=768390" alt="【entity-GitHub¦canonical_name=GitHub】 streak" width="370"/>
+<img align="right" src="https://streak-stats.demolab.com?user=TanayAgrawal20&hide_border=true&background=00000000&ring=7C3AED&fire=4F46E5&currStreakLabel=4F46E5&sideLabels=768390&currStreakNum=768390&sideNums=768390&dates=768390" alt="streak" width="370"/>
 
 I'm a **full-stack developer** who loves taking an idea from a rough sketch all the way to a live, working product.
 
@@ -64,8 +64,8 @@ I'm a **full-stack developer** who loves taking an idea from a rough sketch all 
 <td><b>🧱 MERN Stack</b></td>
 <td>
 
-![【entity-MongoDB¦canonical_name=MongoDB】](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![【entity-Express¦canonical_name=Express】](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
+![badge](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![badge](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
 
@@ -87,7 +87,7 @@ I'm a **full-stack developer** who loves taking an idea from a rough sketch all 
 <td>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![【entity-GitHub¦canonical_name=GitHub】](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)
+![badge](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
@@ -173,7 +173,7 @@ flowchart LR
 
 ---
 
-## 📊 【entity-GitHub¦canonical_name=GitHub】 Stats
+## 📊 Git Hub Stats
 
 <div align="center">
 
