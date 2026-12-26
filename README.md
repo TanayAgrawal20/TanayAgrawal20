@@ -26,13 +26,13 @@
 
 ## 👋 Hey, I'm Tanay
 
-<img align="right" src="https://streak-stats.demolab.com?user=TanayAgrawal20&hide_border=true&background=00000000&ring=7C3AED&fire=4F46E5&currStreakLabel=4F46E5&sideLabels=768390&currStreakNum=768390&sideNums=768390&dates=768390" alt="GitHub streak" width="370"/>
+<img align="right" src="https://streak-stats.demolab.com?user=TanayAgrawal20&hide_border=true&background=00000000&ring=7C3AED&fire=4F46E5&currStreakLabel=4F46E5&sideLabels=768390&currStreakNum=768390&sideNums=768390&dates=768390" alt="【entity-GitHub¦canonical_name=GitHub】 streak" width="370"/>
 
 I'm a **full-stack developer** who loves taking an idea from a rough sketch all the way to a live, working product.
 
 | | |
 |---|---|
-| 🏗️ **End-to-end builder** | Database schemas, REST APIs, auth, and clean responsive UIs |
+| 🏗 **End-to-end builder** | Database schemas, REST APIs, auth, and clean responsive UIs |
 | 🧩 **Why before how** | Features should solve real problems, not just look impressive |
 | 🤖 **Shipping with AI** | My latest project uses Google's Gemini API to generate interview prep from resumes |
 | 🎯 **Open to** | Internships, SDE roles, and interesting collaborations |
@@ -47,10 +47,11 @@ I'm a **full-stack developer** who loves taking an idea from a rough sketch all 
 
 <table>
 <tr>
-<td width="170"><b>🗣️ Languages</b></td>
+<td width="170"><b>🗣 Languages</b></td>
 <td>
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -63,8 +64,8 @@ I'm a **full-stack developer** who loves taking an idea from a rough sketch all 
 <td><b>🧱 MERN Stack</b></td>
 <td>
 
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
+![【entity-MongoDB¦canonical_name=MongoDB】](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![【entity-Express¦canonical_name=Express】](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
 
@@ -82,11 +83,11 @@ I'm a **full-stack developer** who loves taking an idea from a rough sketch all 
 </td>
 </tr>
 <tr>
-<td><b>🛠️ Tools, Auth & Cloud</b></td>
+<td><b>🛠 Tools, Auth & Cloud</b></td>
 <td>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)
+![【entity-GitHub¦canonical_name=GitHub】](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
@@ -114,7 +115,7 @@ I'm a **full-stack developer** who loves taking an idea from a rough sketch all 
 ### Turn a job description + resume into a personalized interview prep report
 
 [![Live App](https://img.shields.io/badge/🌐_Live_App-Visit_Now-4F46E5?style=for-the-badge)](https://genai-job-prep-chi.vercel.app)
-[![Backend API](https://img.shields.io/badge/⚙️_Backend_API-Live-7C3AED?style=for-the-badge)](https://genai-job-prep-backend.onrender.com)
+[![Backend API](https://img.shields.io/badge/⚙_Backend_API-Live-7C3AED?style=for-the-badge)](https://genai-job-prep-backend.onrender.com)
 
 <sub>⏳ The API sleeps on Render's free tier, so the first load may take ~30 seconds.</sub>
 
@@ -148,6 +149,20 @@ flowchart LR
 
 ---
 
+## 🌱 Open Source Contributions
+
+<!-- OSS:START -->
+**3 merged PRs** across 2 projects:
+
+| Project | Contribution | Status |
+|---|---|---|
+| [Commune](https://github.com/Haseeb-MernStack/commune) | [feat(web): the composer and comment boxes grow with what is typed](https://github.com/Haseeb-MernStack/commune/pull/856) | ✅ Merged |
+| [Commune](https://github.com/Haseeb-MernStack/commune) | [perf(web): reserve the scrollbar space so the page does not shift sideways](https://github.com/Haseeb-MernStack/commune/pull/1025) | ✅ Merged |
+| [Cuttle](https://github.com/cuttle-cards/cuttle) | [Lobby invite button](https://github.com/cuttle-cards/cuttle/pull/1600) | ✅ Merged |
+<!-- OSS:END -->
+
+---
+
 ## 🧠 LeetCode
 
 <div align="center">
@@ -158,7 +173,7 @@ flowchart LR
 
 ---
 
-## 📊 GitHub Stats
+## 📊 【entity-GitHub¦canonical_name=GitHub】 Stats
 
 <div align="center">
 
@@ -167,7 +182,6 @@ flowchart LR
 ![Profile Views](https://komarev.com/ghpvc/?username=TanayAgrawal20&style=for-the-badge&color=4F46E5&label=Profile+Views)
 
 </div>
-
 
 ---
 
