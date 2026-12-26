@@ -30,13 +30,23 @@ const projects = new Set(
 
 const rows = prs.map((pr) => {
   const repo = pr.repository_url.replace("https://api.github.com/repos/", "");
-  const name = repo.split("/")[1];
+  const [owner, name] = repo.split("/");
   const title = pr.title.replaceAll("|", "\\|");
-  return `| [${name}](https://github.com/${repo}) | [${title}](${pr.html_url}) | ✅ Merged |`;
+  const avatar = `<img src="https://github.com/${owner}.png?size=40" width="20" height="20" />`;
+  const stars = `![stars](https://img.shields.io/github/stars/${repo}?style=flat-square&color=7C3AED)`;
+  const merged = `![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square)`;
+  return `| ${avatar} **[${name}](https://github.com/${repo})** ${stars} | [${title}](${pr.html_url}) \`#${pr.number}\` | ${merged} |`;
 });
 
+const badge = (label, value) =>
+  `![${label}](https://img.shields.io/badge/${label}-${value}-7C3AED?style=for-the-badge)`;
+
 const section = [
-  `**${prs.length} merged PRs** across ${projects.size} projects:`,
+  `<div align="center">`,
+  "",
+  `${badge("Merged_PRs", prs.length)} ${badge("Projects", projects.size)}`,
+  "",
+  `</div>`,
   "",
   "| Project | Contribution | Status |",
   "|---|---|---|",
