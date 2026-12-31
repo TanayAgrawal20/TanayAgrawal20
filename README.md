@@ -154,6 +154,7 @@ flowchart LR
 <!-- OSS:START -->
 | PR | Repository | Description | Status | Date |
 |---|---|---|---|---|
+| [#1440](https://github.com/Haseeb-MernStack/commune/pull/1440) | **Haseeb-MernStack/commune** | feat(api,web): delete a message and clear a chat, and remove them from the database | [Merged](https://img.shields.io/badge/Merged-8957E5?style=flat) | Dec 2026 |
 | [#1025](https://github.com/Haseeb-MernStack/commune/pull/1025) | **Haseeb-MernStack/commune** | perf(web): reserve the scrollbar space so the page does not shift sideways | [Merged](https://img.shields.io/badge/Merged-8957E5?style=flat) | Dec 2026 |
 | [#856](https://github.com/Haseeb-MernStack/commune/pull/856) | **Haseeb-MernStack/commune** | feat(web): the composer and comment boxes grow with what is typed | [Merged](https://img.shields.io/badge/Merged-8957E5?style=flat) | Dec 2026 |
 | [#1600](https://github.com/cuttle-cards/cuttle/pull/1600) | **cuttle-cards/cuttle** | Lobby: turn invite placeholder into a button that copies the invite link | [Merged](https://img.shields.io/badge/Merged-8957E5?style=flat) | Dec 2026 |
